@@ -1,0 +1,53 @@
+field,data_type,missing_count,missing_pct,unique_values,meaning,transformation
+unique_key,int64,0,0.0,122222,Unique ID of each complaint,Used as received
+created_date,datetime64[ns],0,0.0,100739,Date and time the complaint was filed,Used as received
+closed_date,datetime64[ns],1833,1.5,94086,Date and time the complaint was closed,Used as received
+agency,string,0,0.0,15,City agency handling the complaint,Used as received
+agency_name,object,0,0.0,15,,Used as received
+complaint_type,string,0,0.0,170,Category of the complaint,Used as received
+descriptor,object,2559,2.09,735,,Used as received
+location_type,object,13485,11.03,115,,Used as received
+incident_zip,float64,961,0.79,228,,Used as received
+incident_address,object,3858,3.16,62987,,Used as received
+street_name,object,3862,3.16,5919,,Used as received
+cross_street_1,object,35405,28.97,7587,,Used as received
+cross_street_2,object,35367,28.94,7600,,Used as received
+intersection_street_1,object,39555,32.36,5617,,Used as received
+intersection_street_2,object,39499,32.32,5792,,Used as received
+address_type,object,466,0.38,6,,Used as received
+city,object,5348,4.38,55,,Used as received
+landmark,object,47717,39.04,5010,,Used as received
+status,string,0,0.0,7,Current status of the request,Used as received
+resolution_description,object,2367,1.94,516,,Used as received
+resolution_action_updated_date,object,954,0.78,86084,,Used as received
+community_board,object,0,0.0,77,,Used as received
+council_district,float64,2198,1.8,51,,Used as received
+police_precinct,object,0,0.0,78,,Used as received
+bbl,float64,13069,10.69,52944,,Used as received
+borough,string,0,0.0,6,NYC borough where it happened,Used as received
+x_coordinate_state_plane,float64,1672,1.37,43602,,Used as received
+y_coordinate_state_plane,float64,1673,1.37,49130,,Used as received
+open_data_channel_type,object,0,0.0,5,,Used as received
+park_facility_name,object,139,0.11,297,,Used as received
+park_borough,object,0,0.0,6,,Used as received
+latitude,float64,1673,1.37,65955,Latitude of the location,Used as received
+longitude,float64,1673,1.37,65954,Longitude of the location,Used as received
+location,object,1673,1.37,65955,,Used as received
+descriptor_2,object,74978,61.35,589,,Used as received
+facility_type,object,121846,99.69,1,,Used as received
+vehicle_type,object,117028,95.75,7,,Used as received
+taxi_company_borough,object,122153,99.94,5,,Used as received
+taxi_pick_up_location,object,120913,98.93,1018,,Used as received
+bridge_highway_name,object,121616,99.5,49,,Used as received
+bridge_highway_segment,object,121617,99.5,185,,Used as received
+bridge_highway_direction,object,121902,99.74,81,,Used as received
+road_ramp,object,121932,99.76,53,,Used as received
+due_date,object,121622,99.51,364,,Used as received
+is_closed,bool,0,0.0,2,True if a closed date exists,Derived column
+resolution_hours,float64,1850,1.51,68162,Hours from created to closed (valid closed rows only),Derived column
+invalid_dates,bool,0,0.0,2,True if closed date is before created date,Derived column
+created_year,int64,0,0.0,1,Year the complaint was filed,Derived column
+created_month,int64,0,0.0,12,Month number the complaint was filed,Derived column
+created_weekday,object,0,0.0,7,Day of the week the complaint was filed,Derived column
+created_hour,int64,0,0.0,24,Hour of the day the complaint was filed,Derived column
+invalid_coords,bool,0,0.0,1,True if coordinates fall outside NYC bounds,Derived column
