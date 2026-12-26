@@ -10,8 +10,8 @@ End-to-end analytics project on NYC 311 service requests: API extraction, cleani
 | `03_cleaning.ipynb` | Date parsing, duplicate check, derived fields |
 | `04_data_dictionary.ipynb` | Missing values, text cleaning, coordinate checks, data dictionary |
 | `05_statistics.ipynb` | Mean, median, mode, spread, IQR outliers, skewness, charts |
-| `nyc311_raw_v2.csv` | Raw extract (untouched) |
-| `nyc311_clean_final.csv` | Cleaned analysis-ready data |
+| nyc311_raw_v2.zip | Raw extract (untouched), zipped. Unzip before use |
+| nyc311_clean_final.zip | Cleaned analysis-ready data, zipped. Unzip before use |
 | `data_dictionary.csv` | Field-level data dictionary |
 | `load_to_mysql.py` | Loads the cleaned CSV into MySQL (staging, validate, publish) |
 | `queries.sql` | SQL for the 15 analyst tasks |
