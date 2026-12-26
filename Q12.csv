@@ -1,0 +1,7 @@
+duration_bucket,requests
+1) under 1 hour,27087
+2) 1 to 24 hours,44167
+3) 1 to 3 days,19092
+4) 3 to 7 days,10747
+5) 7 to 30 days,10714
+6) over 30 days,8565
